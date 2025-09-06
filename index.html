@@ -1,7 +1,7 @@
 
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Vidar — Innovative Co-Living</title>
+<title>Vidar — Affordable Co‑Living in Dubai | Smart Urban Housing</title>
 <!-- Favicons for browsers -->
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/vidar_favicon_32x32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/img/vidar_favicon_64x64.png">
@@ -16,7 +16,333 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css"/></head><body>
+<link rel="stylesheet" href="assets/css/style.css"/>
+
+<link rel="canonical" href="https://www.vidar.space/">
+
+<meta name="description" content="Vidar offers affordable, flexible co‑living spaces in Dubai with smart access control, landlord dashboards, and community‑driven housing solutions.">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+
+<!-- Open Graph -->
+<meta property="og:site_name" content="Vidar">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vidar — Affordable Co‑Living in Dubai | Smart Urban Housing">
+<meta property="og:description" content="Transforming apartments into affordable co‑living spaces for young professionals and landlords in Dubai.">
+<meta property="og:url" content="https://www.vidar.space/">
+<meta property="og:image" content="https://www.vidar.space/assets/img/about.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vidar — Affordable Co‑Living in Dubai | Smart Urban Housing">
+<meta name="twitter:description" content="Affordable, flexible co‑living in Dubai with smart access and landlord dashboards.">
+<meta name="twitter:image" content="https://www.vidar.space/assets/img/about.jpg">
+
+<!-- Inline enhancements for the contact form -->
+<style>
+  /* ---------- CONTACT FORM (Vidar-branded) ---------- */
+  #contact .form { max-width: 560px; }
+  #contact .form label { display:block; margin-bottom:12px; font-weight:500; color:#13412F; }
+  #contact .form input, #contact .form textarea, #contact .form button {
+    width:100%; padding:12px; margin-top:4px; border:1px solid #ccc; border-radius:6px;
+    font-size:14px; font-family:inherit; box-sizing:border-box;
+  }
+  #contact .form textarea { resize:vertical; min-height:120px; }
+  #contact .form button.btn { background:#13412F; border:none; color:#fff; font-weight:700; cursor:pointer;
+    transition: background .2s ease, transform .1s ease; }
+  #contact .form button.btn:hover { background:#0f3225; }
+  #contact .form button.btn:active { background:#D9A536; transform:scale(0.98); }
+  .checkbox-inline { display:flex; align-items:flex-start; gap:8px; margin:16px 0; color:#333; line-height:1.4; font-weight:400; }
+  .checkbox-inline input[type="checkbox"] { width:auto; margin-top:3px; accent-color:#13412F; transform:scale(1.15); cursor:pointer; }
+  #form-status { font-size:14px; margin-top:14px; font-weight:600; padding:10px 12px; border-radius:6px; display:none; }
+  #form-status.sending { display:block; background:#f5f5f5; color:#666; border:1px solid #ddd; }
+  #form-status.success { display:block; background:#e8f5e9; color:#2e7d32; border:1px solid #c8e6c9; }
+  #form-status.error { display:block; background:#ffebee; color:#c62828; border:1px solid #ffcdd2; }
+</style>
+
+<style>
+/* ---------- CONTACT CARD (right column) ---------- */
+.contact-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-card h3 {
+  margin: 0 0 4px 0;
+  font-size: 20px;
+  color: #13412F;
+}
+
+.contact-card h4 {
+  margin: 8px 0 6px;
+  font-size: 16px;
+  color: #13412F;
+}
+
+.contact-card .info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.contact-card .row {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-card .row .icon {
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-card .row .icon img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  filter: saturate(0) opacity(0.9);
+}
+
+.contact-card a { text-decoration: none; color: #13412F; font-weight: 600; }
+.contact-card a:hover { text-decoration: underline; }
+
+.contact-card .divider {
+  height: 1px;
+  background: #eee;
+  margin: 6px 0;
+}
+
+.contact-card .hours-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+@media (min-width: 860px) {
+  .contact-card .hours-grid {
+    grid-template-columns: 1fr 1fr; /* two columns on desktop */
+    column-gap: 24px;
+  }
+}
+
+.contact-card .badge-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.contact-card .badge-row .badge {
+  display: inline-block;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  padding: 6px 8px;
+}
+
+.contact-card .social-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.contact-card .social-row img {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+</style>
+<style>
+/* ---------- CONTACT LAYOUT BALANCING ---------- */
+.container.two-col.contact {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) 420px;
+  align-items: start;
+  gap: 32px;
+}
+@media (max-width: 900px) {
+  .container.two-col.contact {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Hide global floating app badges when in view of the contact section to avoid overlap */
+#contact ~ .floating-badges, #contact .floating-badges { display: none !important; }
+
+/* Tighter, cleaner contact card */
+.contact-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border: 1px solid #f0f0f0;
+}
+
+.contact-card h3 { margin: 0; font-size: 20px; color: #13412F; }
+.contact-card h4 { margin: 4px 0; font-size: 16px; color: #13412F; }
+
+.contact-card .info-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.contact-card .row { display: grid; grid-template-columns: 22px 1fr; align-items: center; gap: 8px; }
+.contact-card .row .icon { width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; }
+.contact-card .row .icon img { width: 18px; height: 18px; object-fit: contain; filter: saturate(0) opacity(0.9); }
+.contact-card a { text-decoration: none; color: #13412F; font-weight: 600; }
+.contact-card a:hover { text-decoration: underline; }
+.contact-card .divider { height: 1px; background: #eee; margin: 4px 0 2px; }
+
+/* Hours as a neat single column (avoids missing days on narrow screens) */
+.contact-card .hours-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+
+/* Store badges tidy and small */
+.contact-card .badge-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.contact-card .badge-row .badge { display: inline-block; background: #fff; border-radius: 10px; box-shadow: 0 3px 8px rgba(0,0,0,0.06); padding: 6px 6px; }
+.contact-card .badge-row img { width: 100%; height: auto; display: block; }
+
+/* Social row compact */
+.contact-card .social-row { display: flex; gap: 8px; align-items: center; }
+.contact-card .social-row img { width: 26px; height: 26px; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+</style>
+<style>
+/* Force single-column hours list for proper alignment */
+.contact-card .hours-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr !important;
+  gap: 6px;
+}
+</style>
+<style>
+/* Clean one-line hours layout */
+.contact-card .hours-list{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+.contact-card .hours-list li{
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  border-bottom: 1px dashed #f0f0f0;
+  padding-bottom: 4px;
+}
+.contact-card .hours-list .day{ white-space: nowrap; }
+.contact-card .hours-list .time{ white-space: nowrap; font-weight: 600; color: #13412F; }
+</style>
+<style>
+/* Fix checkbox alignment left of label text */
+#contact .checkbox-inline {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 16px 0;
+  color: #333;
+  line-height: 1.4;
+  font-weight: 400;
+}
+#contact .checkbox-inline input[type="checkbox"] {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  accent-color: #13412F;
+  transform: scale(1.1);
+  cursor: pointer;
+}
+#contact .checkbox-inline span {
+  flex: 1;
+}
+</style>
+<style>
+/* Force checkbox left, text right */
+#contact .checkbox-inline {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 16px 0 !important;
+  color: #333 !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+  flex-wrap: nowrap !important;
+}
+
+#contact .checkbox-inline input[type="checkbox"] {
+  margin: 0 !important;
+  position: relative !important;
+  top: 0 !important;
+  flex: 0 0 auto !important;
+}
+
+#contact .checkbox-inline span {
+  flex: 1 1 auto !important;
+  display: inline-block !important;
+}
+</style>
+<style>
+/* FINAL FIX: make checkbox truly inline (overrides earlier generic label/input rules) */
+#contact .form label.checkbox-inline{
+  display:flex !important;
+  align-items:center !important;
+  gap:10px !important;
+  margin:16px 0 !important;
+}
+/* Don't let the checkbox inherit width:100% from generic inputs */
+#contact .form label.checkbox-inline input[type="checkbox"]{
+  width:auto !important;
+  padding:0 !important;
+  margin:0 !important;
+  border:none !important;
+  transform:none !important;
+  flex:0 0 auto !important;
+}
+#contact .form label.checkbox-inline span{
+  display:inline !important;
+  flex:1 1 auto !important;
+  line-height:1.5 !important;
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Vidar",
+  "url": "https://www.vidar.space/",
+  "image": "https://www.vidar.space/assets/img/logo.png",
+  "telephone": "+971585776981",
+  "email": "ask@vidar.space",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Dubai",
+    "addressCountry": "AE"
+  },
+  "openingHours": ["Mo-Fr 09:00-18:00"],
+  "sameAs": [
+    "https://www.instagram.com/vidar.space/",
+    "https://www.linkedin.com/company/108839985/",
+    "https://www.facebook.com/profile.php?id=61580082519430"
+  ]
+}
+</script>
+
+</head><body>
 <div class="floating-badges">
   <a class="badge" href="#" aria-label="Download on the App Store">
     <img src="assets/img/badges/appstore.png" alt="Download on the App Store"/>
@@ -30,7 +356,7 @@
 
 <header class="site-header">
   <div class="container nav-wrap">
-    <a href="#home" class="logo" aria-label="Vidar home"><img src="assets/img/logo.png" alt="Vidar logo" class="logo-img"/></a>
+    <a href="#home" class="logo" aria-label="Vidar home"><img src="assets/img/logo.png" alt="Vidar logo — co‑living in Dubai" class="logo-img"/></a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
     <nav class="nav">
       <a href="#home" class="nav-link active">Home</a>
@@ -56,7 +382,7 @@
       <h2>For Communities</h2>
       <p>Vidar bridges the gap between affordability and profitability. By transforming empty apartments into vibrant co-living spaces, we create accessible housing, stronger neighborhoods, and smarter cities for the future.</p>
     </div>
-    <div class="card media"><img src="assets/img/about.jpg" alt="Bright modern pod room"/>
+    <div class="card media"><img src="assets/img/about.jpg" alt="Bright modern pod co‑living room in Dubai"/>
       <script>/* placeholder to anchor insert */</script>
     </div>
   </div>
@@ -69,9 +395,9 @@
     <p class="eyebrow">Flexible Co-living</p>
     <h2>Affordable spaces for professionals</h2>
     <div class="card-grid" style="margin-top:1.5rem">
-      <article class="card card--urban"><img src="assets/img/urban-living.jpg" alt="Co-living interior"><div class="card-body"><h3>Urban Living App</h3></div></article>
-      <article class="card"><img src="assets/img/lock.jpg" alt="Smart lock"><div class="card-body"><h3>Smart access control</h3></div></article>
-      <article class="card"><img src="assets/img/dashboard.jpg" alt="Analytics dashboard"><div class="card-body"><h3>Landlord dashboards</h3></div></article>
+      <article class="card card--urban"><img src="assets/img/urban-living.jpg" alt="Co‑living interior in Dubai"><div class="card-body"><h3>Urban Living App</h3></div></article>
+      <article class="card"><img src="assets/img/lock.jpg" alt="Smart access control lock for apartments"><div class="card-body"><h3>Smart access control</h3></div></article>
+      <article class="card"><img src="assets/img/dashboard.jpg" alt="Landlord analytics dashboard for co‑living properties"><div class="card-body"><h3>Landlord dashboards</h3></div></article>
     </div>
   </div>
 </section>
@@ -114,34 +440,87 @@
 <section id="how-it-works" class="section alt"><div class="container">
   <p class="eyebrow">Unlock your space</p><h2>Simple steps for seamless living</h2>
   <div class="card-grid two">
-    <article class="card"><img src="assets/img/phone-booking.jpg" alt="Phone booking app"><div class="card-body"><h3>Flexible booking</h3><p>Experience seamless booking tailored to your needs.</p><a class="link" href="#contact">Learn more</a></div></article>
-    <article class="card"><img src="assets/img/phone-unlock.jpg" alt="Phone unlocking door"><div class="card-body"><h3>Smart access control</h3><p>Unlock your space effortlessly with our smart access system.</p><a class="link" href="#contact">Learn more</a></div></article>
-    <article class="card"><img src="assets/img/dashboard.jpg" alt="Landlord dashboard"><div class="card-body"><h3>Landlord dashboard</h3><p>Manage your properties effortlessly with our landlord dashboard.</p><a class="link" href="#contact">Learn more</a></div></article>
-    <article class="card"><img src="assets/img/employer-portal.jpg" alt="Employer portal"><div class="card-body"><h3>Employer portal</h3><p>Streamline employee housing management with our portal.</p><a class="link" href="#contact">Learn more</a></div></article>
+    <article class="card"><img src="assets/img/phone-booking.jpg" alt="Vidar phone booking app"><div class="card-body"><h3>Flexible booking</h3><p>Experience seamless booking tailored to your needs.</p><a class="link" href="#contact">Learn more</a></div></article>
+    <article class="card"><img src="assets/img/phone-unlock.jpg" alt="Smartphone unlocking a co‑living door"><div class="card-body"><h3>Smart access control</h3><p>Unlock your space effortlessly with our smart access system.</p><a class="link" href="#contact">Learn more</a></div></article>
+    <article class="card"><img src="assets/img/dashboard.jpg" alt="Vidar landlord dashboard"><div class="card-body"><h3>Landlord dashboard</h3><p>Manage your properties effortlessly with our landlord dashboard.</p><a class="link" href="#contact">Learn more</a></div></article>
+    <article class="card"><img src="assets/img/employer-portal.jpg" alt="Vidar employer housing portal"><div class="card-body"><h3>Employer portal</h3><p>Streamline employee housing management with our portal.</p><a class="link" href="#contact">Learn more</a></div></article>
   </div></div>
 </section>
 <section id="contact" class="section"><div class="container two-col contact">
   <div><p class="eyebrow">Get in touch</p><h2>Connect with us for inquiries and support.</h2>
-    <form class="form" action="https://formspree.io/f/xbldzqwy" method="POST">
+    
+    <form class="form" id="contact-form" action="https://formspree.io/f/xwpnwzld" method="POST" novalidate>
       <label>Name*<input type="text" name="name" required placeholder="Jane Smith"></label>
       <label>Email address*<input type="email" name="email" required placeholder="email@website.com"></label>
       <label>Phone number*<input type="tel" name="phone" required placeholder="+971 555 555 555"></label>
-      <label>Message<textarea name="message" rows="4" placeholder="How can we help?"></textarea></label>
-      <label class="checkbox"><input type="checkbox" required> I allow this website to store my submission so they can respond to my inquiry.</label>
-      <button class="btn" type="submit">Submit</button>
-    </form></div>
-  <div class="contact-card"><h3>Get in touch</h3><p><img src="assets/img/icons/email.png" alt="Email" class="contact-icon"> <a href="mailto:home@vidar.space">home@vidar.space</a><br/><img src="assets/img/icons/phone.png" alt="Phone" class="contact-icon"> <a href="tel:+971585776981">0585776981</a><br/> <a href="" target="_blank" rel="noopener"></a></p>
-      <h4>Location</h4><p>📍 Dubai, UAE</p><h4>Hours</h4><ul class="hours">
-          <li>Monday — 9:00am – 6:00pm</li>
-          <li>Tuesday — 9:00am – 6:00pm</li>
-          <li>Wednesday — 9:00am – 6:00pm</li>
-          <li>Thursday — 9:00am – 6:00pm</li>
-          <li>Friday — 9:00am – 6:00pm</li>
-        </ul><div class="store-badges"><a class="badge" href="#" aria-label="Download on the App Store"><img src="assets/img/badges/appstore.png" alt="Download on the App Store"/></a><a class="badge" href="#" aria-label="Get it on Google Play"><img src="assets/img/badges/googleplay.png" alt="Get it on Google Play"/></a></div><h4>Follow us</h4><div class="socials logos"><a href="https://www.linkedin.com/company/108839985/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="assets/img/icons/linkedin.png" alt="LinkedIn" /></a><a href="https://www.instagram.com/vidar.space/" target="_blank" rel="noopener" aria-label="Instagram"><img src="assets/img/icons/instagram.png" alt="Instagram" /></a><a href="https://www.facebook.com/profile.php?id=61580082519430" target="_blank" rel="noopener" aria-label="Facebook"><img src="assets/img/icons/facebook.png" alt="Facebook" /></a></div></div>
+      <label>Subject*<input type="text" name="subject" required placeholder="Subject"></label>
+      <label>Message<textarea name="message" rows="4" placeholder="How can we help?" required></textarea></label>
+      <label class="checkbox-inline"><input type="checkbox" name="consent" required>
+        <span>I allow this website to store my submission so they can respond to my inquiry.</span></label>
+      <input type="hidden" name="_subject" value="Vidar Website Inquiry">
+      <input type="text" name="_gotcha" style="display:none">
+      <button class="btn" id="submit-btn" type="submit">Submit</button>
+      <p id="form-status" aria-live="polite"></p>
+    </form>
+</div>
+  
+<div class="contact-card">
+  <h3>Get in touch</h3>
+
+  <ul class="info-list">
+    <li class="row">
+      <span class="icon"><img src="assets/img/icons/email.png" alt="Email"></span>
+      <a href="mailto:ask@vidar.space">ask@vidar.space</a>
+    </li>
+    <li class="row">
+      <span class="icon"><img src="assets/img/icons/phone.png" alt="Phone"></span>
+      <a href="tel:+971585776981">+971 58 577 6981</a>
+    </li>
+    <li class="divider"></li>
+    <li class="row">
+      <span class="icon">📍</span>
+      <span>Dubai, UAE</span>
+    </li>
+  </ul>
+
+  
+<h4>Hours</h4>
+<ul class="hours-list">
+  <li><span class="day">Monday</span><span class="time">9:00am–6:00pm</span></li>
+  <li><span class="day">Tuesday</span><span class="time">9:00am–6:00pm</span></li>
+  <li><span class="day">Wednesday</span><span class="time">9:00am–6:00pm</span></li>
+  <li><span class="day">Thursday</span><span class="time">9:00am–6:00pm</span></li>
+  <li><span class="day">Friday</span><span class="time">9:00am–6:00pm</span></li>
+</ul>
+
+  <div class="badge-row">
+
+    <a class="badge" href="#" aria-label="Download on the App Store">
+      <img src="assets/img/badges/appstore.png" alt="Download on the App Store"/>
+    </a>
+    <a class="badge" href="#" aria-label="Get it on Google Play">
+      <img src="assets/img/badges/googleplay.png" alt="Get it on Google Play"/>
+    </a>
   </div>
-</div></section>
+
+  <h4>Follow us</h4>
+  <div class="social-row">
+    <a href="https://www.linkedin.com/company/108839985/" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <img src="assets/img/icons/linkedin.png" alt="LinkedIn" />
+    </a>
+    <a href="https://www.instagram.com/vidar.space/" target="_blank" rel="noopener" aria-label="Instagram">
+      <img src="assets/img/icons/instagram.png" alt="Instagram" />
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=61580082519430" target="_blank" rel="noopener" aria-label="Facebook">
+      <img src="assets/img/icons/facebook.png" alt="Facebook" />
+    </a>
+  </div>
+</div>
+</div>
+</section>
+
 <footer class="site-footer"><div class="container footer-wrap">
-  <a href="#home" class="logo small"><img src="assets/img/logo.png" alt="Vidar logo" class="logo-img"/></a>
+  <a href="#home" class="logo small"><img src="assets/img/logo.png" alt="Vidar logo — co‑living in Dubai" class="logo-img"/></a>
   <p>© <span id="year"></span> Vidar. All rights reserved.</p>
   <nav class="footer-nav"><a href="#about">About</a><a href="#how-it-works">How It Works</a><a href="#contact">Contact</a></nav>
 </div></footer>
@@ -150,4 +529,47 @@ document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 <script src="assets/js/scrollspy.js"></script>
   <script src="assets/js/nav-smooth-offset.js"></script>
+
+<!-- Inline JS to handle Formspree inline messages -->
+<script>
+(function () {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+  const statusEl = document.getElementById('form-status');
+  const btn = document.getElementById('submit-btn');
+
+  async function handleSubmit(e) {
+    e.preventDefault();
+    statusEl.textContent = 'Sending…';
+    statusEl.className = 'sending';
+    btn.disabled = true;
+
+    try {
+      const data = new FormData(form);
+      const res = await fetch(form.action, {
+        method: 'POST',
+        body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+
+      if (res.ok) {
+        form.reset();
+        statusEl.textContent = '✅ Thanks! Your message has been sent.';
+        statusEl.className = 'success';
+      } else {
+        const err = await res.json().catch(() => ({}));
+        statusEl.textContent = (err.errors && err.errors.map(e => e.message).join(', ')) || '❌ Sorry, something went wrong.';
+        statusEl.className = 'error';
+      }
+    } catch (err) {
+      statusEl.textContent = '⚠️ Network error. Please try again.';
+      statusEl.className = 'error';
+    } finally {
+      btn.disabled = false;
+    }
+  }
+  form.addEventListener('submit', handleSubmit);
+})();
+</script>
+
 </body></html>
